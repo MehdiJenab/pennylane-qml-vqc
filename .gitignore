@@ -1,0 +1,96 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+share/python-wheels/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+.cache
+.pytest_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+reports/
+
+# Pyenv
+.python-version
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pytype
+.pytype/
+
+# mypy
+.mypy_cache/
+
+# IDEs / editors
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Logs
+*.log
+*.err
+*.out
+
+# Environment files
+.env
+.env.*
+
+# Test artifacts / datasets / outputs
+moons_dataset.png
+circles_dataset.png
+*.ckpt
+*.h5
+*.npz
+
+# Notebook and interactive artefacts
+kernel-*.json
+ipynb_checkpoints/
+
+# Misc
+*.pyc
+*~
+*.swp
+.ropeproject/
+
+# Local VS Code workspace storage
+.vscode/*
+!.vscode/settings.json
